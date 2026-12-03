@@ -8,6 +8,8 @@ int main() {
 	std::vector<int> idList;
 	int input;
 
+	std::cout << "Enter -1 to stop the input" << std::endl;
+
 	while ((std::cin >> input) && input != -1)
 		idList.push_back(input);
 
